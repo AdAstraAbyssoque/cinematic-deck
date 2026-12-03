@@ -1,0 +1,13 @@
+node_modules/
+dist/
+deliver/
+tools/shots/
+tools/sheets/
+template/node_modules/
+template/dist/
+template/deliver/
+template/tools/shots/
+template/tools/sheets/
+template/tools/i18n/zh_todo.json
+template/assets/fonts/zh/
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "name": "cinematic-deck",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-file cinematic HTML presentation (three.js particles, beat clock, presenter tools).",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "build:zh": "bash tools/build_zh.sh",
+    "dev": "node tools/build.mjs --dev",
+    "shots": "node tools/cdp.mjs dist/index.html shots s all && bash tools/shots.sh s 2 960",
+    "lint": "node tools/cdp.mjs dist/index.html lint"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}
